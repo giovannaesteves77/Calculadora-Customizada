@@ -1,0 +1,24 @@
+
+body {
+    background-image: url("https://i.pinimg.com/736x/53/7c/e3/537ce3a8fc00d5be52bef5cc4985a5b8.jpg");
+    background-size: 2000px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: black;
+    color: white;
+    font-family: Montserrat;
+    
+}
+
+
+button {
+    padding: 8px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+
+
+#demo2, #demo3, #demo4 {
+    margin-top: 5px;
+}
